@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-tint: #bfc8cd;
+  --color-primary: #bfc8cd;
+  --color-on-secondary-fixed-variant: #384b43;
+  --color-surface-container-low: #0f1e22;
+  --color-outline: #8e9194;
+  --color-on-secondary-fixed: #0c1f19;
+  --color-on-surface: #d6e5eb;
+  --color-surface-container-lowest: #031015;
+  --color-on-secondary-container: #a5bab0;
+  --color-surface: #07151a;
+  --color-on-tertiary-fixed-variant: #92001c;
+  --color-on-error: #690005;
+  --color-on-tertiary-fixed: #410007;
+  --color-secondary-fixed: #d2e7dd;
+  --color-surface-dim: #07151a;
+  --color-inverse-primary: #576064;
+  --color-on-primary-fixed-variant: #40484c;
+  --color-background: #07151a;
+  --color-secondary: #b6cbc2;
+  --color-secondary-container: #384b43;
+  --color-inverse-surface: #d6e5eb;
+  --color-tertiary-fixed: #ffdad8;
+  --color-inverse-on-surface: #253338;
+  --color-primary-container: #1a2226;
+  --color-tertiary: #ffb3b1;
+  --color-error: #ffb4ab;
+  --color-surface-variant: #29373c;
+  --color-on-primary: #293236;
+  --color-outline-variant: #43474a;
+  --color-on-error-container: #ffdad6;
+  --color-error-container: #93000a;
+  --color-surface-bright: #2d3b40;
+  --color-on-tertiary: #680011;
+  --color-primary-fixed: #dbe4e9;
+  --color-primary-fixed-dim: #bfc8cd;
+  --color-on-primary-container: #81898e;
+  --color-surface-container-high: #1e2c31;
+  --color-on-secondary: #21342d;
+  --color-on-primary-fixed: #151d21;
+  --color-tertiary-container: #4b0009;
+  --color-surface-container-highest: #29373c;
+  --color-secondary-fixed-dim: #b6cbc2;
+  --color-tertiary-fixed-dim: #ffb3b1;
+  --color-surface-container: #142226;
+  --color-on-surface-variant: #c4c7ca;
+  --color-on-tertiary-container: #f74651;
+  --color-on-background: #d6e5eb;
+
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  --spacing-unit: 4px;
+  --spacing-gutter: 24px;
+  --spacing-margin-mobile: 16px;
+  --spacing-container-max: 1440px;
+  --spacing-margin-desktop: 48px;
+
+  --font-headline-lg: "Space Grotesk", sans-serif;
+  --font-headline-md: "Space Grotesk", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-headline-lg-mobile: "Space Grotesk", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-label-tactical: "JetBrains Mono", monospace;
+
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 1.1;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 1.3;
+  --text-headline-md--font-weight: 600;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.5;
+  --text-body-md--font-weight: 400;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 1.2;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.6;
+  --text-body-lg--font-weight: 400;
+
+  --text-label-tactical: 12px;
+  --text-label-tactical--line-height: 1.0;
+  --text-label-tactical--letter-spacing: 0.1em;
+  --text-label-tactical--font-weight: 500;
+  
+  --animate-pulse-glow: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.misty-overlay {
+  background: radial-gradient(circle at top right, rgba(191, 200, 205, 0.05), transparent);
+}
+
+.glass-card {
+  backdrop-filter: blur(16px);
+  background: rgba(15, 30, 34, 0.7);
+  border: 1px solid rgba(67, 71, 74, 0.3);
+}
+
+.corner-bracket-tl {
+  border-top: 2px solid #bfc8cd;
+  border-left: 2px solid #bfc8cd;
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  top: -1px;
+  left: -1px;
+}
+
+.corner-bracket-br {
+  border-bottom: 2px solid #bfc8cd;
+  border-right: 2px solid #bfc8cd;
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ── GitHub Button ── */
+.github-btn-wrapper {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.github-tooltip {
+  color: #fff;
+  background: rgba(36, 38, 42, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.05em;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(6px);
+  transition: all 0.25s ease;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.github-btn-wrapper:hover .github-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.github-btn {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #4d4d4d;
+  background-color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+.github-btn:hover {
+  color: #fff;
+  box-shadow: 3px 2px 45px 0px rgba(0,0,0,0.25);
+}
+
+.github-btn svg {
+  position: relative;
+  z-index: 1;
+  width: 20px;
+  height: 20px;
+}
+
+.github-btn .filled {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: #24262a;
+  transition: all 0.3s ease-in-out;
+}
+
+.github-btn:hover .filled {
+  height: 100%;
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
