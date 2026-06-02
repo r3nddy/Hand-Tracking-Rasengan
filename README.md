@@ -1,14 +1,14 @@
 ## Teknologi yang Digunakan
 
 - **Framework**: [Next.js 16](https://nextjs.org/) (React 19)
-- **Styling**: Vanilla CSS (Tailwind CSS V4) dengan efek Glassmorphism modern dan kustomisasi tema taktis.
+- **Styling**: Vanilla CSS (Tailwind CSS V4)
 - **Computer Vision**: [@mediapipe/hands](https://google.github.io/mediapipe/solutions/hands.html) via CDN.
 
 ## Cara Menjalankan Secara Lokal
 
 ### Prasyarat
 
-Pastikan Anda sudah menginstal [Node.js](https://nodejs.org/) di komputer/laptop Anda.
+Pastikan Anda sudah menginstal [Node.js](https://nodejs.org/).
 
 ### Instalasi
 
