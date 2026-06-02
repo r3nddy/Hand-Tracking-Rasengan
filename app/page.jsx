@@ -10,6 +10,7 @@ export default function Home() {
   const narutooRef = useRef(null);
   const sasukeRef = useRef(null);
   const rasenganAudioRef = useRef(null);
+  const chidoriAudioRef = useRef(null);
   const scriptsLoadedRef = useRef(0);
 
   const [status, setStatus] = useState("INITIALIZING...");
@@ -186,6 +187,15 @@ export default function Home() {
     }
   }, [activeL]);
 
+  useEffect(() => {
+    if (activeR && chidoriAudioRef.current) {
+      chidoriAudioRef.current.currentTime = 0;
+      chidoriAudioRef.current.play().catch(() => {});
+    } else if (!activeR && chidoriAudioRef.current) {
+      chidoriAudioRef.current.pause();
+    }
+  }, [activeR]);
+
   return (
     <>
       <Script
@@ -215,7 +225,7 @@ export default function Home() {
         <div className="github-btn-wrapper">
           <div className="github-tooltip">GitHub</div>
           <a
-            href="https://github.com/r3nddy"
+            href="https://github.com/r3nddy/Hand-Tracking-Rasengan"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -371,6 +381,13 @@ export default function Home() {
 
               {/* Rasengan Audio */}
               <audio ref={rasenganAudioRef} src="/assets/rasengan.mp3" loop />
+
+              {/* Chidori Audio */}
+              <audio
+                ref={chidoriAudioRef}
+                src="/assets/Chidori-sound-effect.mp3"
+                loop
+              />
             </div>
 
             <div
@@ -399,7 +416,10 @@ export default function Home() {
                 style={{ background: "rgba(67,71,74,0.4)" }}
               />
               <div className="flex items-center gap-3">
-                <Zap size={20} style={{ color: "var(--color-on-surface-variant)" }} />
+                <Zap
+                  size={20}
+                  style={{ color: "var(--color-on-surface-variant)" }}
+                />
                 <div>
                   <div
                     className="font-label-tactical text-[10px] uppercase tracking-widest"
