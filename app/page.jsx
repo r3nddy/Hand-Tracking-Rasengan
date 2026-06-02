@@ -407,7 +407,7 @@ export default function Home() {
                     className="font-headline-md text-[14px] font-semibold"
                     style={{ color: "var(--color-on-surface)" }}
                   >
-                    Rasengan · Naruto
+                    Chidori · Sasuke
                   </div>
                 </div>
               </div>
@@ -452,7 +452,7 @@ export default function Home() {
                     className="font-headline-md text-[14px] font-semibold"
                     style={{ color: "var(--color-on-surface)" }}
                   >
-                    Chidori · Sasuke
+                    Rasengan · Naruto
                   </div>
                 </div>
               </div>
